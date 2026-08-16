@@ -41,7 +41,7 @@ This repository is currently in its **initial setup stage**:
 
 This project incorporates structured, traceable AI-assisted engineering workflows:
 
-- **Repository Setup**: Antigravity was used as the AI development assistant to generate the initial repository structure, configuration, and documentation files.
+- **Repository Setup**: Antigravity, an agentic development environment, was used as the AI development assistant to generate the initial repository structure, configuration, and documentation files.
 - **Human Review**: All AI-generated files and configurations were reviewed before being committed.
 - **Documentation Critique**: Claude Chat was used separately as an external reviewer to critique and refine the README documentation.
 - **Traceability**: All AI-assisted changes are tracked with atomic commits following the [Conventional Commits](https://www.conventionalcommits.org/) specification.
